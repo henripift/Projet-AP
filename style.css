@@ -1,6 +1,112 @@
-* {
+html {
+    font-size: 16px;
+}
+
+main, body, section {
     background-color: #3E291B;
     color: white;
+}
+
+
+a {
+    text-decoration: none !important;
+    color: gray !important;
+}
+
+section {
+    padding: 20px;
+    min-height: 35vh;
+    padding-top: 15vh !important;
+}
+
+
+
+#landing-page {
+    text-align: center;
+}
+
+#landing-page h1 {
+    font-size: 2.5rem;
+}
+
+#landing-page p {
+    margin-bottom: 30px;
+}
+
+#landing-page a {
+    background-color: white;
+    padding: 13px 20px;
+    border-radius: 5px;
+
+}
+
+#last-reviews h2, #suggests h2 {
+    font-size: 1.75rem;
+}
+
+#last-reviews .reviews {
+    gap: 1em;
+    
+}
+
+#last-reviews .reviews .review div {
+    border: 1px solid white;
+    padding: 10px;
+    width: 11.5em;
+}
+
+#last-reviews .reviews .review div:first-child {
+    min-height: 150px;
+} 
+
+.rev img {
+    display: none;
+}
+
+.barre {
+    width: 9em;
+    border: 1px solid white;
+}
+
+#suggests .box-suggest {
+    width: 95vw;
+    height: 12vh;
+    border: 1px solid white;
+}
+
+#suggests .box-suggest img{
+    z-index: -1;
+}
+
+#suggests .box-suggest a{
+    display: block;
+    position: relative;
+    width: 35vw;
+    bottom: -30%;
+    right: -60%;
+    text-align: center;
+    z-index: 2;
+    background-color: white;
+    padding: 7px 14px;
+    border-radius: 10px;
+}
+
+.box-films {
+    gap: 1em;
+}
+
+.box-films img {
+    border: 1px solid white;
+    width: 28vw;
+    height: 20vh;
+}
+
+footer {
+    padding: 10px;
+}
+
+footer .row {
+    text-align: end;
 }
 
 
@@ -8,8 +114,24 @@
 .navbar {
     position: relative;
     z-index: 10;
-    background-color: rgba(0, 0, 0, 0);
+    background-color: #2b1a10;
 }
+
+.navbar a {
+    color: white !important;
+}
+
+#carouselExample {
+    display: none;
+}
+
+
+footer {
+    background-color: #553c2b; /* couleur de ton choix */
+    color: white;
+}
+
+
 
 @media (max-width : 1920px) {
     .navbar a{
@@ -26,5 +148,93 @@
     }
     .navbar ul {
         gap: 1rem;
+    }
+}
+
+
+@media (min-width : 900px) {       
+
+    html {
+        font-size: 24px;
+    }
+
+    #landing-page h1 {
+        margin-bottom: 10px !important;
+    }
+
+    #landing-page p {
+        width: 65vw;
+    }
+
+    .reviews {
+        flex-direction: column;
+    }
+
+    .rev img {
+        display: block;
+        margin-right: 20px;
+        border: 1px solid white;
+    }
+
+    #last-reviews .reviews .review div {
+        padding: 10px;
+        width: 35.5em;
+    }
+
+    #last-reviews .reviews .review div:first-child {
+        display: none;
+    }
+    
+    .box-films img {
+        display: none;
+    }
+
+    #carouselExample {
+        display: block;
+    }
+
+    #carouselExample .carousel-item {
+        width: 35vw;
+    }
+
+    #carouselExample .carousel-item .d-flex{
+        gap: 1em;
+    }
+
+    #carouselExample .carousel-item .d-flex img{
+        border: 1px solid white;
+        width: 12em;
+        height: 25vh;
+    }
+
+    #suggests .d-flex {
+        flex-direction: row !important;
+    }
+
+    #suggests .box-suggest {
+        width: 50vw;
+        height: 25vh;
+        border: 1px solid white;
+        margin-right: 5em;
+    }
+
+    #suggests .box-suggest a{
+        display: block;
+        position: relative;
+        width: 20vw;
+        bottom: -55%;
+        right: -55%;
+        text-align: center;
+        z-index: 2;
+        background-color: white;
+        padding: 7px 14px;
+        border-radius: 10px;
+    }
+
+}
+
+@media (min-width: 2000px) {
+    #last-reviews .reviews .review div {
+        width: 75.5em;
     }
 }

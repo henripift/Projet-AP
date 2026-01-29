@@ -41,38 +41,78 @@
         </nav>
     </header>
     <main role="main">
-        <section id="landing-page">
-            <h1>Le Blog de [nom du client]</h1>
-            <p id="sous-titres">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus ratione sed ad voluptatibus sunt repudiandae! Eum possimus quam aut, et voluptates, iure similique earum mollitia nesciunt atque officiis recusandae eligendi.</p>
+        <section id="landing-page" class="d-flex flex-column align-items-center".>
+            <h1 class="mb-3">Le Blog de [nom du client]</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus ratione sed ad voluptatibus sunt repudiandae! Eum possimus quam aut, et voluptates, iure similique earum mollitia nesciunt atque officiis recusandae eligendi.</p>
             <a href="">A propos de moi</a>
         </section>
         <section id="last-reviews">
-            <h3>mes dernières critiques</h3>
-            <div class="barre"></div>
-            <div class="reviews d-flex">
-                <div>
-                    <img src="" alt="affiche-film">
-                    <p>[Titre + synopsis du film]</p>
+            <h2>Mes dernières critiques</h2>
+            <div class="barre mb-5"></div>
+            <div class="reviews d-flex justify-content-center">
+                <div class="rev d-flex">
+                    <img src="medias/montecarlo.jpeg" alt="affiche-film">
+                    <div class="review">
+                        <div>
+                            <img src="" alt="affiche-film">
+                        </div>
+                        <div>
+                            <p>[Titre + synopsis du film]</p>
+                        </div>
+                    </div>
                 </div>
-                <div>
+                <div class="rev d-flex">
                     <img src="" alt="affiche-film">
-                    <p>[Titre + synopsis du film]</p>
+                    <div class="review">
+                        <div>
+                            <img src="" alt="affiche-film">
+                        </div>
+                        <div>
+                            <p>[Titre + synopsis du film]</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
         <section id="suggests">
-            <h3>Une suggestion de film ?</h3>
-            <div class="barre"></div>
-            <div class="box-suggest">
-                <img src="" alt="suggérez le film de votre choix">
-                <a href="">Suggestions →</a>
-            </div>
-            <div class="box-films d-flex">
-                <img src="" alt="affiche-film"><img src="" alt="affiche-film"><img src="" alt="affiche-film">
+            <h2>Une suggestion de film ?</h2>
+            <div class="barre mb-5"></div>
+            <div class="d-flex flex-column align-items-center">
+                <div class="box-suggest mb-5">
+                    <img src="" alt="suggérez le film de votre choix">
+                    <a href="">Suggestions →</a>
+                </div>
+                <div class="box-films d-flex mt-5">
+                    <img src="medias/montecarlo.jpeg" alt="affiche-film"><img src="" alt="affiche-film"><img src="" alt="affiche-film">
+                </div>
+                <div id="carouselExample" class="carousel slide">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="d-flex justify-content-center">
+                                <img src="medias/montecarlo.jpeg" class="d-block" alt="affiche-film">
+                                <img src="..." class="d-block" alt="affiche-film">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="d-flex justify-content-center">
+                                <img src="..." class="d-block" alt="affiche-film">
+                                <img src="..." class="d-block" alt="affiche-film">
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
             </div>
         </section>
     </main>
-    <footer role="contentinfo">
+    <footer role="contentinfo" class="pt-3 pb-3">
         <div class="row">
             <div class="col-3">[nom du client</div>
             <div class="col-9">[réseaux sociaux du client]</div>
