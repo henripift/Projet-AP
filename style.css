@@ -1,0 +1,30 @@
+* {
+    background-color: #3E291B;
+    color: white;
+}
+
+
+
+.navbar {
+    position: relative;
+    z-index: 10;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+@media (max-width : 1920px) {
+    .navbar a{
+        font-size: 1.5rem;
+    }
+    .navbar ul {
+        gap: 2rem;
+    }
+}
+
+@media (max-width : 1400px) {
+    .navbar a{
+        font-size: 1rem;
+    }
+    .navbar ul {
+        gap: 1rem;
+    }
+}

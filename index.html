@@ -3,10 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <title>Site Blog</title>
 </head>
 <body>
-    
+    <header role="banner">
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container-fluid">
+                <!-- BOUTON DU MENU BURGER -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"href="#">À propos de moi</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#propos">Mon blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#nouveaute">Suggestions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Connexion</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section id="landing-page">
+            <h1>Le Blog de [nom du client]</h1>
+            <p id="sous-titres">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus ratione sed ad voluptatibus sunt repudiandae! Eum possimus quam aut, et voluptates, iure similique earum mollitia nesciunt atque officiis recusandae eligendi.</p>
+            <a href="">A propos de moi</a>
+        </section>
+        <section id="last-reviews">
+            <h3>mes dernières critiques</h3>
+            <div class="barre"></div>
+            <div class="reviews d-flex">
+                <div>
+                    <img src="" alt="affiche-film">
+                    <p>[Titre + synopsis du film]</p>
+                </div>
+                <div>
+                    <img src="" alt="affiche-film">
+                    <p>[Titre + synopsis du film]</p>
+                </div>
+            </div>
+        </section>
+        <section id="suggests">
+            <h3>Une suggestion de film ?</h3>
+            <div class="barre"></div>
+            <div class="box-suggest">
+                <img src="" alt="suggérez le film de votre choix">
+                <a href="">Suggestions →</a>
+            </div>
+            <div class="box-films d-flex">
+                <img src="" alt="affiche-film"><img src="" alt="affiche-film"><img src="" alt="affiche-film">
+            </div>
+        </section>
+    </main>
+    <footer role="contentinfo">
+        <div class="row">
+            <div class="col-3">[nom du client</div>
+            <div class="col-9">[réseaux sociaux du client]</div>
+        </div>
+        <div class="row">
+            <div class="col-3"></div>
+            <div class="col-9">[liens vers les différentes pages]</div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
